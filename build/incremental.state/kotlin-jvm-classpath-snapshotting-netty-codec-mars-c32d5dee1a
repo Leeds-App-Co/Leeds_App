@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "/Users/samueladeogun/Library/Caches/JetBrains/Kotlin/.m2.cache/io/netty/netty-codec-marshalling/4.2.16.Final/netty-codec-marshalling-4.2.16.Final.jar"
+    ],
+    "inputFilesState": {
+        "/Users/samueladeogun/Library/Caches/JetBrains/Kotlin/.m2.cache/io/netty/netty-codec-marshalling/4.2.16.Final/netty-codec-marshalling-4.2.16.Final.jar": "size 20377 mtime 2026-11-29T00:19:58.723804064Z mode 420 owner samueladeogun group staff"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "/Users/samueladeogun/Desktop/some things/2850 codes/L_Apps/Leeds_App/build/ic-cache/classpath-snapshots/netty-codec-marshalling-4.2.16.Final.jar-3dd1845b2df0af4e45ac9340ee4889b725815b3086ea43d495b5b7e1779055b7.abi"
+    ],
+    "outputFilesState": {
+        "/Users/samueladeogun/Desktop/some things/2850 codes/L_Apps/Leeds_App/build/ic-cache/classpath-snapshots/netty-codec-marshalling-4.2.16.Final.jar-3dd1845b2df0af4e45ac9340ee4889b725815b3086ea43d495b5b7e1779055b7.abi": "size 5684 mtime 2026-12-04T02:45:20.675373398Z mode 420 owner samueladeogun group staff"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

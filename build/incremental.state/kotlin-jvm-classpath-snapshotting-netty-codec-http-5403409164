@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "/Users/samueladeogun/Library/Caches/JetBrains/Kotlin/.m2.cache/io/netty/netty-codec-http/4.2.16.Final/netty-codec-http-4.2.16.Final.jar"
+    ],
+    "inputFilesState": {
+        "/Users/samueladeogun/Library/Caches/JetBrains/Kotlin/.m2.cache/io/netty/netty-codec-http/4.2.16.Final/netty-codec-http-4.2.16.Final.jar": "size 678387 mtime 2026-11-29T00:19:59.456180936Z mode 420 owner samueladeogun group staff"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "/Users/samueladeogun/Desktop/some things/2850 codes/L_Apps/Leeds_App/build/ic-cache/classpath-snapshots/netty-codec-http-4.2.16.Final.jar-131863a5530a9423ee8fe54eec987654e182555119352f2de370e2495b5b5945.abi"
+    ],
+    "outputFilesState": {
+        "/Users/samueladeogun/Desktop/some things/2850 codes/L_Apps/Leeds_App/build/ic-cache/classpath-snapshots/netty-codec-http-4.2.16.Final.jar-131863a5530a9423ee8fe54eec987654e182555119352f2de370e2495b5b5945.abi": "size 130179 mtime 2026-12-04T02:45:20.714985082Z mode 420 owner samueladeogun group staff"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

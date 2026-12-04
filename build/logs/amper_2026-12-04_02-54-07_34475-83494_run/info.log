@@ -1,0 +1,6 @@
+Kotlin Toolchain version 0.12.2 (82a1532, 2026-09-15)
+running on Mac OS X 27.2.1 jvm arch aarch64
+
+00:00.814 WARN                            AmperSubcommand           Running Kotlin CLI version (0.12.2) is different from the project wrapper version (0.14.0). NOTE: If you are using the global wrapper, make sure you run it inside the project directory.
+00:01.201 INFO  :Leeds_App:compileJvm     Slf4jExtensionsKt         Compiling module 'Leeds_App' for platform 'jvm'...
+00:04.274 INFO  :Leeds_App:compileJvm     MessagesKt                Compilation successful for Leeds_App [jvm]

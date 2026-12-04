@@ -1,0 +1,15 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {},
+    "inputFiles": [],
+    "inputFilesState": {},
+    "outputValues": {},
+    "outputFiles": [
+        "/Users/samueladeogun/Library/Caches/JetBrains/Kotlin/.m2.cache/org/jetbrains/kotlin/kotlin-serialization-compiler-plugin-embeddable/2.4.10/kotlin-serialization-compiler-plugin-embeddable-2.4.10.jar"
+    ],
+    "outputFilesState": {
+        "/Users/samueladeogun/Library/Caches/JetBrains/Kotlin/.m2.cache/org/jetbrains/kotlin/kotlin-serialization-compiler-plugin-embeddable/2.4.10/kotlin-serialization-compiler-plugin-embeddable-2.4.10.jar": "size 570248 mtime 2026-11-29T21:55:51.681376182Z mode 420 owner samueladeogun group staff"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

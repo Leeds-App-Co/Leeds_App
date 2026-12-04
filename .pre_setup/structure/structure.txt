@@ -1,0 +1,18 @@
+src/main/kotlin/app/
+  Application.kt       # Ktor setup and database connection
+  Routes.kt            # Page routes and form handlers
+  Models.kt            # Kotlin data classes
+  Tables.kt            # Exposed table definitions
+  AppRepository.kt     # Database queries
+  FAQBot.kt            # Fixed questions and answers
+
+src/main/resources/
+  templates/
+    base.peb
+    dashboard.peb
+    timetable.peb
+    notifications.peb
+    card.peb
+    info.peb
+    chatbot.peb
+  static/styles.css

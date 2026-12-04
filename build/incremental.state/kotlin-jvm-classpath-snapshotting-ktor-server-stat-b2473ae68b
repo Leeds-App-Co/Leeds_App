@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "/Users/samueladeogun/Library/Caches/JetBrains/Kotlin/.m2.cache/io/ktor/ktor-server-status-pages-jvm/3.5.2/ktor-server-status-pages-jvm-3.5.2.jar"
+    ],
+    "inputFilesState": {
+        "/Users/samueladeogun/Library/Caches/JetBrains/Kotlin/.m2.cache/io/ktor/ktor-server-status-pages-jvm/3.5.2/ktor-server-status-pages-jvm-3.5.2.jar": "size 34128 mtime 2026-12-04T00:12:47.555814194Z mode 420 owner samueladeogun group staff"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "/Users/samueladeogun/Desktop/some things/2850 codes/L_Apps/Leeds_App/build/ic-cache/classpath-snapshots/ktor-server-status-pages-jvm-3.5.2.jar-9bd2c9bde5ded4127be3dd10dc113a73e57171b703c02609a8c72ef5e8d0c7ce.abi"
+    ],
+    "outputFilesState": {
+        "/Users/samueladeogun/Desktop/some things/2850 codes/L_Apps/Leeds_App/build/ic-cache/classpath-snapshots/ktor-server-status-pages-jvm-3.5.2.jar-9bd2c9bde5ded4127be3dd10dc113a73e57171b703c02609a8c72ef5e8d0c7ce.abi": "size 3300 mtime 2026-12-04T03:14:33.2043807Z mode 420 owner samueladeogun group staff"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

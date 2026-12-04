@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "/Users/samueladeogun/Library/Caches/JetBrains/Kotlin/.m2.cache/io/ktor/ktor-server-content-negotiation-jvm/3.5.2/ktor-server-content-negotiation-jvm-3.5.2.jar"
+    ],
+    "inputFilesState": {
+        "/Users/samueladeogun/Library/Caches/JetBrains/Kotlin/.m2.cache/io/ktor/ktor-server-content-negotiation-jvm/3.5.2/ktor-server-content-negotiation-jvm-3.5.2.jar": "size 39750 mtime 2026-11-29T21:55:48.579188857Z mode 420 owner samueladeogun group staff"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "/Users/samueladeogun/Desktop/some things/2850 codes/L_Apps/Leeds_App/build/ic-cache/classpath-snapshots/ktor-server-content-negotiation-jvm-3.5.2.jar-0f198dab897368d6fbd28ffd54dcef5e1372680cae0651c66f8caf65aa54b145.abi"
+    ],
+    "outputFilesState": {
+        "/Users/samueladeogun/Desktop/some things/2850 codes/L_Apps/Leeds_App/build/ic-cache/classpath-snapshots/ktor-server-content-negotiation-jvm-3.5.2.jar-0f198dab897368d6fbd28ffd54dcef5e1372680cae0651c66f8caf65aa54b145.abi": "size 4992 mtime 2026-12-04T02:45:20.302178782Z mode 420 owner samueladeogun group staff"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

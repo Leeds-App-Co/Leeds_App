@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "/Users/samueladeogun/Library/Caches/JetBrains/Kotlin/.m2.cache/io/ktor/ktor-io-jvm/3.5.2/ktor-io-jvm-3.5.2.jar"
+    ],
+    "inputFilesState": {
+        "/Users/samueladeogun/Library/Caches/JetBrains/Kotlin/.m2.cache/io/ktor/ktor-io-jvm/3.5.2/ktor-io-jvm-3.5.2.jar": "size 305409 mtime 2026-11-29T00:19:57.680675185Z mode 420 owner samueladeogun group staff"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "/Users/samueladeogun/Desktop/some things/2850 codes/L_Apps/Leeds_App/build/ic-cache/classpath-snapshots/ktor-io-jvm-3.5.2.jar-16a56922bf7c8dfaa6c6242306ff2ce557ecd716fcee4edc0b32c5d8337639c3.abi"
+    ],
+    "outputFilesState": {
+        "/Users/samueladeogun/Desktop/some things/2850 codes/L_Apps/Leeds_App/build/ic-cache/classpath-snapshots/ktor-io-jvm-3.5.2.jar-16a56922bf7c8dfaa6c6242306ff2ce557ecd716fcee4edc0b32c5d8337639c3.abi": "size 43401 mtime 2026-12-04T02:45:20.760893185Z mode 420 owner samueladeogun group staff"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "/Users/samueladeogun/Library/Caches/JetBrains/Kotlin/.m2.cache/io/ktor/ktor-events-jvm/3.5.2/ktor-events-jvm-3.5.2.jar"
+    ],
+    "inputFilesState": {
+        "/Users/samueladeogun/Library/Caches/JetBrains/Kotlin/.m2.cache/io/ktor/ktor-events-jvm/3.5.2/ktor-events-jvm-3.5.2.jar": "size 6402 mtime 2026-11-29T00:19:59.151260083Z mode 420 owner samueladeogun group staff"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "/Users/samueladeogun/Desktop/some things/2850 codes/L_Apps/Leeds_App/build/ic-cache/classpath-snapshots/ktor-events-jvm-3.5.2.jar-9f891b878cf81fd89a47e6492251318d9df9c910fc4b5e165190b70f9c1f38c6.abi"
+    ],
+    "outputFilesState": {
+        "/Users/samueladeogun/Desktop/some things/2850 codes/L_Apps/Leeds_App/build/ic-cache/classpath-snapshots/ktor-events-jvm-3.5.2.jar-9f891b878cf81fd89a47e6492251318d9df9c910fc4b5e165190b70f9c1f38c6.abi": "size 922 mtime 2026-12-04T02:45:20.602593784Z mode 420 owner samueladeogun group staff"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}
