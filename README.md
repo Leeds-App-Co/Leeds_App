@@ -13,8 +13,8 @@ Here's a list of features included in this project:
 
 | Name | Description |
 |------|-------------|
-| [kotlinx.serialization](https://start.ktor.io/p/io.ktor/server-kotlinx-serialization) | Handles JSON serialization using kotlinx.serialization library |
 | [Content Negotiation](https://start.ktor.io/p/io.ktor/server-content-negotiation) | Provides automatic content conversion according to Content-Type and Accept headers |
+| [kotlinx.serialization](https://start.ktor.io/p/io.ktor/server-kotlinx-serialization) | Handles JSON serialization using kotlinx.serialization library |
 | [Exposed](https://start.ktor.io/p/org.jetbrains/server-exposed) | Adds Exposed database to your application |
 | [Pebble](https://start.ktor.io/p/io.ktor/server-pebble) | Allows you to use Pebble templates as views within your application |
 
@@ -25,9 +25,9 @@ To build or run the project, use one of the following tasks:
 
 | Task | Description |
 |------|-------------|
-| `./gradlew test`    | Run the tests     |
-| `./gradlew build`   | Build the project |
-| `./gradlew run`     | Run the server    |
+| `./kotlin test`    | Run the tests     |
+| `./kotlin build`   | Build the project |
+| `./kotlin run`     | Run the server    |
 
 If the server starts successfully, you'll see the following output:
 ```

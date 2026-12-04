@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "/Users/samueladeogun/Library/Caches/JetBrains/Kotlin/.m2.cache/net/mamoe/yamlkt/yamlkt-jvm/0.13.0/yamlkt-jvm-0.13.0.jar"
+    ],
+    "inputFilesState": {
+        "/Users/samueladeogun/Library/Caches/JetBrains/Kotlin/.m2.cache/net/mamoe/yamlkt/yamlkt-jvm/0.13.0/yamlkt-jvm-0.13.0.jar": "size 267548 mtime 2026-11-29T00:19:58.067159677Z mode 420 owner samueladeogun group staff"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "/Users/samueladeogun/Desktop/some things/2850 codes/L_Apps/Leeds_App/build/ic-cache/classpath-snapshots/yamlkt-jvm-0.13.0.jar-85838fd470aa744302ac1e24097428041a395cde29624101043b82edca93ef5d.abi"
+    ],
+    "outputFilesState": {
+        "/Users/samueladeogun/Desktop/some things/2850 codes/L_Apps/Leeds_App/build/ic-cache/classpath-snapshots/yamlkt-jvm-0.13.0.jar-85838fd470aa744302ac1e24097428041a395cde29624101043b82edca93ef5d.abi": "size 34428 mtime 2026-12-04T02:45:20.588847404Z mode 420 owner samueladeogun group staff"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

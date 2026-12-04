@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "/Users/samueladeogun/Library/Caches/JetBrains/Kotlin/.m2.cache/org/eclipse/jetty/alpn/alpn-api/1.1.3.v20160715/alpn-api-1.1.3.v20160715.jar"
+    ],
+    "inputFilesState": {
+        "/Users/samueladeogun/Library/Caches/JetBrains/Kotlin/.m2.cache/org/eclipse/jetty/alpn/alpn-api/1.1.3.v20160715/alpn-api-1.1.3.v20160715.jar": "size 5557 mtime 2026-11-29T00:19:59.784968566Z mode 420 owner samueladeogun group staff"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "/Users/samueladeogun/Desktop/some things/2850 codes/L_Apps/Leeds_App/build/ic-cache/classpath-snapshots/alpn-api-1.1.3.v20160715.jar-a1f48cd534210b65c7f4d69e05018bbde4bbc6181090c5203ed3a1e7f057b67f.abi"
+    ],
+    "outputFilesState": {
+        "/Users/samueladeogun/Desktop/some things/2850 codes/L_Apps/Leeds_App/build/ic-cache/classpath-snapshots/alpn-api-1.1.3.v20160715.jar-a1f48cd534210b65c7f4d69e05018bbde4bbc6181090c5203ed3a1e7f057b67f.abi": "size 1040 mtime 2026-12-04T02:45:20.508493703Z mode 420 owner samueladeogun group staff"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

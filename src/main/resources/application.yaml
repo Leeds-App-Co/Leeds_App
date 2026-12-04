@@ -1,9 +1,0 @@
-ktor:
-  deployment:
-    port: 8080
-  application:
-    modules:
-      - uk.co.leeds.SerializationKt.configureSerialization
-      - uk.co.leeds.ExposedKt.configureExposed
-      - uk.co.leeds.PebbleKt.configurePebble
-      - uk.co.leeds.RoutingKt.configureRouting

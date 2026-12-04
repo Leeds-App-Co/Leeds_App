@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "/Users/samueladeogun/Library/Caches/JetBrains/Kotlin/.m2.cache/org/jetbrains/exposed/exposed-core/1.5.0/exposed-core-1.5.0.jar"
+    ],
+    "inputFilesState": {
+        "/Users/samueladeogun/Library/Caches/JetBrains/Kotlin/.m2.cache/org/jetbrains/exposed/exposed-core/1.5.0/exposed-core-1.5.0.jar": "size 1168426 mtime 2026-12-04T02:33:08.035466852Z mode 420 owner samueladeogun group staff"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "/Users/samueladeogun/Desktop/some things/2850 codes/L_Apps/Leeds_App/build/ic-cache/classpath-snapshots/exposed-core-1.5.0.jar-bc061fe83a9bfe959aa11a39c46d1225ce3d3044c26e0368440db97e05435025.abi"
+    ],
+    "outputFilesState": {
+        "/Users/samueladeogun/Desktop/some things/2850 codes/L_Apps/Leeds_App/build/ic-cache/classpath-snapshots/exposed-core-1.5.0.jar-bc061fe83a9bfe959aa11a39c46d1225ce3d3044c26e0368440db97e05435025.abi": "size 173627 mtime 2026-12-04T02:45:20.589501445Z mode 420 owner samueladeogun group staff"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

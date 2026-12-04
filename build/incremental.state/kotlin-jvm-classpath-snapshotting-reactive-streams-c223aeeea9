@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "/Users/samueladeogun/Library/Caches/JetBrains/Kotlin/.m2.cache/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.jar"
+    ],
+    "inputFilesState": {
+        "/Users/samueladeogun/Library/Caches/JetBrains/Kotlin/.m2.cache/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.jar": "size 11640 mtime 2026-12-04T02:33:08.906837911Z mode 420 owner samueladeogun group staff"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "/Users/samueladeogun/Desktop/some things/2850 codes/L_Apps/Leeds_App/build/ic-cache/classpath-snapshots/reactive-streams-1.0.4.jar-2cf07df1d3248a8fcc21f0ab57a61f7925b14f673d8d13d0957c40045ace4442.abi"
+    ],
+    "outputFilesState": {
+        "/Users/samueladeogun/Desktop/some things/2850 codes/L_Apps/Leeds_App/build/ic-cache/classpath-snapshots/reactive-streams-1.0.4.jar-2cf07df1d3248a8fcc21f0ab57a61f7925b14f673d8d13d0957c40045ace4442.abi": "size 4100 mtime 2026-12-04T02:45:20.538842924Z mode 420 owner samueladeogun group staff"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}
