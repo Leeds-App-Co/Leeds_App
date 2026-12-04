@@ -1,0 +1,71 @@
+classDiagram
+    direction TB
+
+    class AppRoutes {
+        +showDashboard()
+        +showTimetable()
+        +updateTimetableEntry()
+        +showNotifications()
+        +showStudentCard()
+        +showStudentInfo()
+        +askChatbot()
+    }
+
+    class PebbleViews {
+        +render(template, data)
+    }
+
+    class AppRepository {
+        +getStudent(studentId)
+        +getTimetable(studentId)
+        +updateEntryAndCreateNotification(studentId, entry)
+        +getNotifications(studentId)
+        +getStudentInfo()
+    }
+
+    class Student {
+        +Long id
+        +String studentNumber
+        +String name
+        +String email
+        +String course
+    }
+
+    class TimetableEntry {
+        +Long id
+        +Long studentId
+        +String moduleName
+        +LocalDateTime startsAt
+        +LocalDateTime endsAt
+        +String location
+        +Boolean cancelled
+    }
+
+    class Notification {
+        +Long id
+        +Long studentId
+        +String message
+        +Instant createdAt
+        +Boolean read
+    }
+
+    class StudentInfo {
+        +Long id
+        +String title
+        +String description
+        +String link
+    }
+
+    class FAQBot {
+        +answer(question) String
+    }
+
+    AppRoutes ..> PebbleViews : renders pages
+    AppRoutes ..> AppRepository : reads and writes
+    AppRoutes ..> FAQBot : asks
+    AppRepository ..> Student
+    AppRepository ..> TimetableEntry
+    AppRepository ..> Notification
+    AppRepository ..> StudentInfo
+    Student "1" --> "0..*" TimetableEntry : has
+    Student "1" --> "0..*" Notification : receives
