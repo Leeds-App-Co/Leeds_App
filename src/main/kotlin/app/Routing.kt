@@ -13,20 +13,19 @@ fun Application.configureRouting() {
             call.displayHomepage()
         }
 
-        post("/login") {
-            call.getDetails()
+        // post("/login") {
+        //     call.getDetails()
         }
-    }
 }
 
 suspend fun RoutingCall.displayHomepage() {
     respondTemplate("login.peb", emptyMap())
 }
 
-suspend fun RoutingCall.getDetails() {
-    val form = receiveParameters()
-    val username = form["username"]?.trim().orEmpty()
-    val password = form["password"].orEmpty()
+// suspend fun RoutingCall.getDetails() {
+//     val form = receiveParameters()
+//     val username = form["username"]?.trim().orEmpty()
+//     val password = form["password"].orEmpty()
 
-    // Database check happens here
-}
+//     // Database check happens here
+// }
