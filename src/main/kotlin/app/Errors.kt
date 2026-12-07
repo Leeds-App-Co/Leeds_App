@@ -9,6 +9,7 @@ import io.ktor.server.request.*
 fun Application.configureErrorHandling() {
     install(StatusPages) {
         status(HttpStatusCode.NotFound) { call, status ->
+            call.response.status(status)
             call.respondTemplate("not-found.peb", mapOf(
                 "status" to status,
                 "path" to call.request.path()
