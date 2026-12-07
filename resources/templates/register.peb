@@ -1,0 +1,51 @@
+{% extends "base.peb" %}
+
+{% block title %}Register – University Portal{% endblock %}
+
+{% block body %}
+<article style="max-width: 28rem; margin: 3rem auto;">
+  <header>
+    <hgroup>
+      <h1>University Portal</h1>
+      <p>Create your university account.</p>
+    </hgroup>
+  </header>
+
+  {% if error %}
+  <p role="alert">{{ error }}</p>
+  {% endif %}
+
+  <form method="post" action="/register">
+    <label>
+      Full name
+      <input type="text" name="name" value="{{ name }}" autocomplete="name" required>
+    </label>
+
+    <label>
+      Student number
+      <input type="text" name="studentId" value="{{ studentId }}" inputmode="numeric" pattern="[0-9]+" required>
+    </label>
+
+    <label>
+      University email
+      <input type="email" name="email" value="{{ email }}" autocomplete="email" required>
+    </label>
+
+    <label>
+      Password
+      <input type="password" name="password" autocomplete="new-password" required>
+    </label>
+
+    <label>
+      Confirm password
+      <input type="password" name="confirmPassword" autocomplete="new-password" required>
+    </label>
+
+    <button type="submit">Register</button>
+  </form>
+
+  <footer>
+    <small>Already have an account? <a href="/">Sign in</a></small>
+  </footer>
+</article>
+{% endblock %}
