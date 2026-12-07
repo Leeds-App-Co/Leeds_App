@@ -10,6 +10,10 @@ import io.ktor.server.request.*
 
 fun Application.configureRouting() {
     routing {
+
+        staticResouces("/static", "static")  //serves files from resources/static
+
+
         get("/") {
             call.displayHomepage()
         }
@@ -28,6 +32,16 @@ fun Application.configureRouting() {
 
         post("/register") {
           call.getRegisterDetails()
+        }
+
+
+
+        get("/calendar") {          // load the timetable page
+            call.displayCalendar()
+        }
+
+        get("/calendar.ics") {      //getb sthe ical link for fullcalender
+            call.getCalendarFile()
         }
   }
 }
@@ -102,3 +116,29 @@ suspend fun RoutingCall.getRegisterDetails() {
   AppDatabase.addUser(studentId, name, email, password)
   respondRedirect("/dashboard")
 }
+
+
+// fills in calendar.peb and sends to browser
+suspend fun RoutingCall.displayCalendar() {
+    val link = request.queryParameters["link"] ?: ""
+    //requests link
+    respondTemplate("calendar.peb", mapOf(
+        "link" to link,
+        "error" to ""
+    ))
+}
+
+//downloasd ical link and send sback
+suspend fun RoutingCall.getCalendarFile() {
+    val link = request.queryParameters["link"] ?: ""
+    try {
+        // swap webcal and https so java can download it
+        val text = URI(link.replace("webcal://", "https://")).toURL().readText()
+        respondText(text, ContentType.parse("text/calendar"))
+    } catch (e: Exception) { // bad link
+        respondText("bad link", status = HttpStatusCode.BadRequest)
+    }
+}
+
+
+
