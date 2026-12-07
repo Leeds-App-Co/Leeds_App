@@ -3,8 +3,4 @@ ktor:
     port: 8080
   application:
     modules:
-      - uk.co.leeds.SerializationKt.configureSerialization
-      - uk.co.leeds.ExposedKt.configureExposed
-      - uk.co.leeds.TemplatesKt.configureTemplates
-      - uk.co.leeds.RoutingKt.configureRouting
-      - uk.co.leeds.ErrorsKt.configureErrorHandling
+      - uk.co.leeds.MainKt.module

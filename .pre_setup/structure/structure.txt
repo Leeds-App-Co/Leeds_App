@@ -1,12 +1,14 @@
 src/main/kotlin/app/
-  Application.kt       # Ktor setup and database connection
-  Routes.kt            # Page routes and form handlers
+  Main.kt       # Ktor setup and database connection
+  Routing.kt            # Page routes and form handlers
   Models.kt            # Kotlin data classes
-  Tables.kt            # Exposed table definitions
+  Exposed.kt            # Exposed table definitions
   AppRepository.kt     # Database queries
   FAQBot.kt            # Fixed questions and answers
+  Serialization.kt
+  Templates.kt 
 
-src/main/resources/
+resources/
   templates/
     base.peb
     dashboard.peb
@@ -15,4 +17,8 @@ src/main/resources/
     card.peb
     info.peb
     chatbot.peb
+    error.peb
+    not-found.peb
+    sigin.peb
+    login.peb
   static/styles.css

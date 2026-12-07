@@ -1,8 +1,0 @@
-Kotlin Toolchain version 0.12.2 (82a1532, 2026-09-15)
-running on Mac OS X 27.2.1 jvm arch aarch64
-
-00:00.438 WARN                            AmperSubcommand           Running Kotlin CLI version (0.12.2) is different from the project wrapper version (0.14.0). NOTE: If you are using the global wrapper, make sure you run it inside the project directory.
-00:00.764 INFO  :Leeds_App:compileJvm     Slf4jExtensionsKt         Compiling module 'Leeds_App' for platform 'jvm'...
-00:03.044 ERROR :Leeds_App:compileJvm     LoggingProblemReporter    /Users/samueladeogun/Desktop/some things/2850 codes/L_Apps/Leeds_App/src/main/kotlin/app/Routing.kt:13:34: No value passed for parameter 'model'.
-00:03.044 ERROR :Leeds_App:compileJvm     KotlinBuildToolsApiKt     /Users/samueladeogun/Desktop/some things/2850 codes/L_Apps/Leeds_App/src/main/kotlin/app/Routing.kt:13:34: No value passed for parameter 'model'.
-00:03.065 ERROR                           MainKt                    Task ':Leeds_App:compileJvm' failed: Kotlin compilation failed with 1 errors (see above)

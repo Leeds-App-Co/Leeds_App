@@ -6,6 +6,7 @@ import io.ktor.server.routing.*
 import io.ktor.server.pebble.*
 import io.pebbletemplates.pebble.loader.ClasspathLoader
 import io.ktor.server.http.content.*
+import io.ktor.server.request.*
 
 fun Application.configureRouting() {
     routing {
@@ -14,9 +15,17 @@ fun Application.configureRouting() {
         }
 
         post("/login") {
-            call.getDetails()
+             call.getDetails()
         }
-    }
+
+        get("/dashboard") {
+          call.respondTemplate("dashboard.peb", emptyMap())
+        }
+
+        get("/register") {
+          call.respondTemplate("register.peb", emptyMap())
+        }
+  }
 }
 
 suspend fun RoutingCall.displayHomepage() {
@@ -24,9 +33,14 @@ suspend fun RoutingCall.displayHomepage() {
 }
 
 suspend fun RoutingCall.getDetails() {
-    val form = receiveParameters()
-    val username = form["username"]?.trim().orEmpty()
-    val password = form["password"].orEmpty()
+  val form = receiveParameters()
+  val email = form["email"]?.trim().orEmpty()
+  val password = form["password"].orEmpty()
+  val dbPassword = AppDatabase.getPasswordByEmail(email)
 
-    // Database check happens here
+  if (dbPassword != null && dbPassword == password) {
+    respondRedirect("/dashboard")
+  } else {
+    respondText("Incorrect email or password")
+  }
 }
