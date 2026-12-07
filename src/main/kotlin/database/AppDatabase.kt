@@ -45,4 +45,34 @@ object AppDatabase {
       .singleOrNull()
       ?.get(CredentialTable.password)
   }
+
+  suspend fun emailExists(email: String): Boolean = 
+  suspendTransaction(db) {
+    StudentTable
+    .selectAll()
+    .where { StudentTable.studentEmail eq email }
+    .count() > 0
+  }
+
+  suspend fun studentIdExists(studentId: Int): Boolean =
+  suspendTransaction(db) {
+    StudentTable
+    .selectAll()
+    .where { StudentTable.studentId eq studentId }
+    .count() > 0
+  }
+
+  suspend fun addUser(addStudentId: Int, addStudentName: String, addStudentEmail: String, addPassword: String) {
+    suspendTransaction(db) {
+      val id = StudentTable.insertAndGetId {
+        it[studentId] = addStudentId
+        it[studentName] = addStudentName
+        it[studentEmail] = addStudentEmail
+      }
+      CredentialTable.insert {
+        it[CredentialTable.studentId] = id
+        it[password] = addPassword
+      }
+    }
+  }
 }
