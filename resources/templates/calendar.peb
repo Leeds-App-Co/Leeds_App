@@ -1,0 +1,20 @@
+{% extends "base.peb" %}
+
+{% block title %}My Timetable{% endblock %}
+
+{% block body %}
+<form role="group" method="get" action="/calendar">
+    <input type="url" name="link" placeholder="Enter your iCal link here" value="{{ link }}" required>
+    <button>Enter</button>
+</form>
+
+<p id="error">{% if error is not empty %}{{ error }}{% endif %}</p>
+
+<div id="calendar"></div>
+
+{# FullCalendar scripts, then your own script #}
+<script src="https://cdn.jsdelivr.net/npm/ical.js@1.5.0/build/ical.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.19/index.global.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@fullcalendar/icalendar@6.1.19/index.global.min.js"></script>
+<script src="/static/calendar.js"></script>
+{% endblock %}
