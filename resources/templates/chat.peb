@@ -1,0 +1,17 @@
+{% extends "base.peb" %}
+{% block title %}George AI{% endblock %}                   
+{% block body %}                                          
+<a href="/dashboard">← Home</a>                           
+<h2>George AI</h2>                                        
+
+{% for m in messages %}               {# creates body of the chat#}                       
+  <p><strong>{% if m.role == "user" %}You{% else %}George AI{% endif %}:</strong> {{ m.text }}</p>
+{% endfor %}                                              {# End of the loop #}
+
+<form action="/chat" method="post">                       {# sends to POST /chat in Routing.kt #}
+  <fieldset role="group">                                 
+    <input type="text" name="question" placeholder="Message George AI..." required>  {# name="question" is what rrouting.kt reads #}
+    <button type="submit">Send</button>                   {#sends the question #}
+  </fieldset>                                             
+</form>                                                   
+{% endblock %}                                              

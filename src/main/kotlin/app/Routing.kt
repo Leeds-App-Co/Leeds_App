@@ -7,11 +7,15 @@ import io.ktor.server.pebble.*
 import io.pebbletemplates.pebble.loader.ClasspathLoader
 import io.ktor.server.http.content.*
 import io.ktor.server.request.*
+import io.ktor.http.*
+import java.net.URI
+
+val chatHistory = mutableListOf<ChatMessage>()   // The whole chat, kept in memory (shared by everyone, wiped on restart)
 
 fun Application.configureRouting() {
     routing {
 
-        staticResouces("/static", "static")  //serves files from resources/static
+        staticResources("/static", "static")  //serves files from resources/static
 
 
         get("/") {
@@ -43,6 +47,23 @@ fun Application.configureRouting() {
         get("/calendar.ics") {      //getb sthe ical link for fullcalender
             call.getCalendarFile()
         }
+
+        //george show ai page
+        get("/chat"){
+            call.respondTemplate("chat.peb", mapOf("messages" to chatHistory))
+            //fill in chat.peb and give it the chat under the name messages
+        }                                                                  
+
+        //groq recieving message from chat or home page
+        post("/chat") {                                                    
+            val question = call.receiveParameters()["question"]?.trim() ?: ""  // cleans whats put into the form
+            if (question.isNotEmpty()) {                                   
+                chatHistory.add(ChatMessage("user", question))             // remember what student said
+                val answer = askGroq(chatHistory)                          // Senf the whole chat to ai and wait untiol,they reply
+                chatHistory.add(ChatMessage("assistant", answer))          // remember what ai said
+            }                                                             
+            call.respondRedirect("/chat")                                  // sned browser to /get chat
+        }                                                                  // End of POST /chat
   }
 }
 

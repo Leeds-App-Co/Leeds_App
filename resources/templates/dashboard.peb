@@ -3,4 +3,36 @@
 {% block body %}
 <h1>Home Page</h1>
 
+<div class="grid" style="grid-template-columns: repeat(3, 1fr)">   {# 3 equal columns, even on a phone #}
+
+  {# notifications: takes 2 of the 3 columns #}
+  <article style="grid-column: span 2">
+    <h3>Notifications</h3>
+    <ul>
+      <li>Welcome to the Leeds student app!</li>
+      <li>Your timetable has been updated.</li>
+      <li>Library opening hours change this week.</li>
+    </ul>
+  </article>
+
+  {# timetable: a square tile, the whole tile is a link #}
+  <a href="/calendar">
+    <article>
+      <h3>Timetable</h3>
+      <p>View your classes</p>
+    </article>
+  </a>
+
+  {# ai block: takes the full width #}
+  <article style="grid-column: span 3">
+    <form action="/chat" method="post">              {# Submit to POST /chat in Routing.kt #}
+      <fieldset role="group">
+        <input type="text" name="question" placeholder="Ask George AI anything..." required>
+        <button type="submit">Ask</button>
+      </fieldset>
+    </form>
+  </article>
+
+</div>
+
 {% endblock %}
