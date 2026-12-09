@@ -16,7 +16,7 @@ if (link){ //makes a new calendar saying where to draw it and then object in it 
             const parts =  [];   //everything we want to show gets pushed to this list
             if (arg.view.type !== "listWeek"){ //check the viewing type
                 const time = document.createElement("div"); //make a new empty div to hold the time
-                time.timeContent = arg.timeText;            //put time into that div
+                time.textContent = arg.timeText;            //put time into that div
                 parts.push(time);                           //add that to list
             }
             const title = document.createElement("div"); //new div for lesson name

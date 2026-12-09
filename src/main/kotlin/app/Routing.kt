@@ -57,6 +57,8 @@ fun Application.configureRouting() {
             call.getCalendarFile()
         }
 
+
+//NFC CHECKIN STUFF
         get("/checkin"){
           call.respondTemplate("checkin.peb", mapOf("checkins" to checkInHistory))
           //loads up checkin.peb passing history as checkins
@@ -86,7 +88,7 @@ fun Application.configureRouting() {
         }
 
 
-
+//AI SECTION
         //george show ai page
         get("/chat"){
             call.respondTemplate("chat.peb", mapOf("messages" to chatHistory))
@@ -176,6 +178,9 @@ suspend fun RoutingCall.getRegisterDetails() {
   AppDatabase.addUser(studentId, name, email, password)
   respondRedirect("/dashboard")
 }
+
+
+//CALENDAR STUFF
 
 
 // fills in calendar.peb and sends to browser
