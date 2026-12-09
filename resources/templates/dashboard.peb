@@ -33,6 +33,14 @@
     </form>
   </article>
 
+
+    <a href="/checkin">                                 
+    <article>                                             
+      <h3>Check-in</h3>                                   
+      <p>Your room history</p>                            
+    </article>                                            
+  </a>                                                    
+
 </div>
 
 {% endblock %}

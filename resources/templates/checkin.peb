@@ -1,0 +1,46 @@
+{# page setup: uses base.peb's layout and sets the tab title #}
+{% extends "base.peb" %}
+{% block title %}Location Check-in{% endblock %}
+{% block body %}
+
+{# confirm popup: only shows when the page was opened from a tag (room is set) #}
+{% if room is not empty %}
+<dialog open>
+  <article>
+    <h3>Confirm check-in</h3>
+    <p>You are about to check in to <strong>{{ room }}</strong></p>
+    <footer>
+      <form method="post" action="/checkin/confirm">
+        <input type="hidden" name="room" value="{{ room }}">
+        <a href="/checkin" role="button" class="secondary" >No</a>
+        <button type="submit">Yes</button>
+      </form>
+    </footer>
+  </article>
+</dialog>
+{% endif %}
+
+<a href="/dashboard">← Home</a>
+<h2>Location Check-in</h2>
+
+{# scan section: tells the student how to check in #}
+<article>
+  <h3>Scan</h3>
+  <p>Tap your phone on the NFC tag in the room to check in.</p>
+</article>
+
+<h3>History</h3>
+
+{# empty message: only shows if there are no check-ins yet #}
+{% if checkins is empty %}
+  <article>No check-ins yet.</article>
+{% endif %}
+
+{# history list: one card per check-in (room + time), newest first #}
+{% for c in checkins %}
+  <article>
+    <strong>{{ c.room }}</strong><br>
+    <small>{{ c.time }}</strong>
+  </article>
+{% endfor %}
+{% endblock %}

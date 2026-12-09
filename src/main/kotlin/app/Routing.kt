@@ -9,13 +9,22 @@ import io.ktor.server.http.content.*
 import io.ktor.server.request.*
 import io.ktor.http.*
 import java.net.URI
+import java.time.LocalDateTime
+import java.time.format.DateTimeFormatter
 
-val chatHistory = mutableListOf<ChatMessage>()   // The whole chat, kept in memory (shared by everyone, wiped on restart)
+val chatHistory = mutableListOf<ChatMessage>()   // the whole chat kept in memory used by
+
+data class CheckIn(val room: String, val time: String)
+//when and where the checkin is
+
+val checkInHistory = mutableListOf<CheckIn>()
+//every check inkept in memory
 
 fun Application.configureRouting() {
     routing {
 
-        staticResources("/static", "static")  //serves files from resources/static
+        staticResources("/static", "static")  //serves files from resources/static for
+        //for js
 
 
         get("/") {
@@ -47,6 +56,36 @@ fun Application.configureRouting() {
         get("/calendar.ics") {      //getb sthe ical link for fullcalender
             call.getCalendarFile()
         }
+
+        get("/checkin"){
+          call.respondTemplate("checkin.peb", mapOf("checkins" to checkInHistory))
+          //loads up checkin.peb passing history as checkins
+        }
+
+        get("/checkin/tap"){
+          val room = call.request.queryParameters["room"]?.trim() ?: ""
+          //gets the room from the link and returns nothing if there isnt a room
+          if (room.isEmpty()){
+            call.respondRedirect("/checkin")  
+            return@get                        //stop
+          }
+          call.respondTemplate("checkin.peb", mapOf(
+            "checkins" to checkInHistory,    //sends data needed
+            "room" to room
+          ))
+        }
+
+
+        post("/checkin/confirm"){
+          val room = call.receiveParameters()["room"]?.trim() ?: ""
+          if (room.isNotEmpty()){
+            val time = LocalDateTime.now().format(DateTimeFormatter.ofPattern("dd MMM yyyy, HH:mm"))
+            checkInHistory.add(0, CheckIn(room, time)) //save to top of history
+          }
+          call.respondRedirect("/checkin")
+        }
+
+
 
         //george show ai page
         get("/chat"){
