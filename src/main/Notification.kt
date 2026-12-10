@@ -139,7 +139,7 @@ class NotificationService{
                 EnrolmentTable.moduleCode eq old.moduleCode
             }
             .map{
-                it[EnrolmentT]
+                it[EnrolmentTable]
             }
 
         }
