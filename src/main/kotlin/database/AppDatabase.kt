@@ -7,6 +7,7 @@ import org.jetbrains.exposed.v1.r2dbc.insert
 import org.jetbrains.exposed.v1.r2dbc.insertAndGetId
 import org.jetbrains.exposed.v1.r2dbc.selectAll
 import kotlinx.coroutines.flow.singleOrNull
+import com.password4j.Password
 
 object AppDatabase {
   const val URL = "r2dbc:h2:file:///./h2"
@@ -22,6 +23,7 @@ object AppDatabase {
   }
 
   suspend fun testData() {
+    val testPassword = Password.hash("test123").addRandomSalt(8).withScrypt()
     suspendTransaction(db) {
       if (StudentTable.selectAll().count() == 0L) {
         val id = StudentTable.insertAndGetId {
@@ -31,7 +33,7 @@ object AppDatabase {
         }
         CredentialTable.insert {
           it[CredentialTable.studentId] = id
-          it[password] = "test123"
+          it[password] = testPassword.result
         }
       }
     }
@@ -63,6 +65,7 @@ object AppDatabase {
   }
 
   suspend fun addUser(addStudentId: Int, addStudentName: String, addStudentEmail: String, addPassword: String) {
+    val passwordHash = Password.hash(addPassword).addRandomSalt(8).withScrypt()
     suspendTransaction(db) {
       val id = StudentTable.insertAndGetId {
         it[studentId] = addStudentId
@@ -71,7 +74,7 @@ object AppDatabase {
       }
       CredentialTable.insert {
         it[CredentialTable.studentId] = id
-        it[password] = addPassword
+        it[password] = passwordHash.result
       }
     }
   }

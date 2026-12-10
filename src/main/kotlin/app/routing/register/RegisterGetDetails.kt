@@ -39,6 +39,10 @@ suspend fun RoutingCall.getRegisterDetails() {
     return fail("Student number must be a number.")
   }
 
+  if (password.length < 8 || password.any {it.isWhitespace() }) {
+    return fail("Password must be at least 8 characters with no spaces.")
+  }
+
   if (password != confirmPassword) {
     return fail("Passwords do not match.")
   }

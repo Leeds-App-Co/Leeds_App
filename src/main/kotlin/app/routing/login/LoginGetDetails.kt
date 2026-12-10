@@ -4,6 +4,7 @@ import io.ktor.server.response.*
 import io.ktor.server.routing.*
 import io.ktor.server.pebble.*
 import io.ktor.server.request.*
+import com.password4j.Password
 
 fun Route.LoginGetDetailsRoute() {
   post("/login") {
@@ -18,10 +19,10 @@ suspend fun RoutingCall.getDetails() {
   val password = form["password"].orEmpty()
   val dbPassword = AppDatabase.getPasswordByEmail(email)
 
-  if (dbPassword != null && dbPassword == password) {
+  if (dbPassword != null && Password.check(password, dbPassword).withScrypt()) {
     respondRedirect("/dashboard")
   } else {
-    respondText("Incorrect email or password")
+    respondTemplate("login.peb", mapOf("error" to "Incorrect Email or Password", "email" to email))
   }
 }
 
