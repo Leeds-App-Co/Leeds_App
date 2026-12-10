@@ -6,11 +6,14 @@
 <article style="max-width: 28rem; margin: 3rem auto;">
   <header>
     <hgroup>
-      <h1>University Portal</h1>
+      <h1>University Login</h1>
       <p>Sign in with your university account.</p>
     </hgroup>
   </header>
 
+  {% if error %}
+  <p role="alert"> {{ error }}</p>
+  {% endif %}
 
   <form method="post" action="/login">
     <label>

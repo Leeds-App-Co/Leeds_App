@@ -5,6 +5,7 @@ h2-r2dbc = "1.1.0.RELEASE"
 kotlin = "2.4.20"
 logback = "1.6.3"
 sqlite = "3.53.4.0"
+p4j = "1.8.4"
 
 [libraries]
 exposed-core = { module = "org.jetbrains.exposed:exposed-core", version.ref = "exposed" }
@@ -13,3 +14,4 @@ h2database-h2 = { module = "com.h2database:h2", version.ref = "h2" }
 h2database-r2dbc = { module = "io.r2dbc:r2dbc-h2", version.ref = "h2-r2dbc" }
 logback-classic = { module = "ch.qos.logback:logback-classic", version.ref = "logback" }
 sqlite-jdbc = { module = "org.xerial:sqlite-jdbc", version.ref = "sqlite" }
+password4j = { module = "com.password4j:password4j", version.ref = "p4j" }
