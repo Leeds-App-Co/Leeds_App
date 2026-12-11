@@ -16,6 +16,8 @@ dependencies:
   - $ktor.server.statusPages
   - $libs.sqlite.jdbc: runtime-only
   - $libs.password4j
+  - $ktor.server.sessions
+  - $ktor.server.auth
 
 test-dependencies:
   - $ktor.server.testHost

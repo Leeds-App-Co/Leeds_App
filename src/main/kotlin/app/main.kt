@@ -12,8 +12,10 @@ fun Application.module() {
       AppDatabase.createSchema()
       AppDatabase.testData()
     }
+    configureSessions()
+    configureAuthentication()
     configureRouting()
     configureSerialization()
     configureTemplates()
     configureErrorHandling()
-}
+   }
