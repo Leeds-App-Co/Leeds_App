@@ -1,6 +1,33 @@
 {% extends "base.peb" %}
-{% block title %}Home Page{% endblock %}
-{% block body %}
-<h1>Home Page</h1>
 
+{% block title %}Dashboard – University Portal{% endblock %}
+
+{% block body %}
+<header>
+  <hgroup>
+    <h1>Dashboard</h1>
+    <p>Welcome, {{ name }}</p>
+  </hgroup>
+</header>
+
+<section>
+  <div class="grid">
+    <article>
+      <header>Timetable</header>
+      <p>View your lectures and seminars on a calendar.</p>
+      <footer><a href="/calendar" role="button">Open timetable</a></footer>
+    </article>
+    <article>
+      <header>Campus Map</header>
+      <p>Going where?</p>
+      <footer><a href="/map" role="button">Open Map</a>
+    </article>
+  </div>
+</section>
+
+<header>
+  <form method="post" action="/logout">
+    <button type="submit" class="secondary">Log Out</button>
+  </form>
+</header>
 {% endblock %}

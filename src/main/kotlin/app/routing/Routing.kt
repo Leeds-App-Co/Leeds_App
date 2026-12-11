@@ -10,23 +10,31 @@ import io.ktor.server.request.*
 import io.ktor.http.ContentType
 import io.ktor.http.HttpStatusCode
 import java.net.URI
+import io.ktor.server.auth.*
 
 fun Application.configureRouting() {
     routing {
 
       staticResources("/static", "static")  //serves files from resources/static
+      
+      authenticate("auth-session") {
+        HomepageRoutes()
+
+        get("/calendar.ics") {      //getb sthe ical link for fullcalender
+          call.getCalendarFile()
+        }
+
+        get("/calendar") {          // load the timetable page
+          call.displayCalendar()
+        }
+
+        MapRoutes()
+      }
 
       LoginRoutes()
-      HomepageRoutes()
       RegisterRoutes()
 
-      get("/calendar") {          // load the timetable page
-          call.displayCalendar()
-      }
-
-      get("/calendar.ics") {      //getb sthe ical link for fullcalender
-          call.getCalendarFile()
-      }
+      
     }
 }
 
